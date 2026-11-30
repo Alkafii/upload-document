@@ -1,0 +1,2 @@
+"column_name","column_default","is_identity","is_nullable"
+"id","nextval('upload_document_id_seq'::regclass)","NO","NO"
