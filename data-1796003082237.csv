@@ -1,0 +1,3 @@
+"id","username","password","created_at","role"
+8,"user","$2b$10$lzO8QNRMlJhmHBknm.fsneuvPtoowi6YIneegHN7DfcsvJheGptp6","2026-11-23 15:17:52.166791","user"
+5,"admin","$2b$10$zSIcKcCUEf3OlO5bOtY/ruNL0.SdEyODSI.tyvBF9bBhUFBXOSqU2","2026-11-23 15:08:41.238584","admin"
