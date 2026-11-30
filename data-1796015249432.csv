@@ -1,2 +1,0 @@
-"constraint_name","table_name","column_name","foreign_table_name","foreign_column_name","delete_rule"
-"document_name_upload_document_id_fkey","uploaded_documents","upload_document_id","upload_document","id","CASCADE"
