@@ -73,3 +73,15 @@ router.get("/delete_file", checkAuth, async (req, res) => {
     return res.status(500).send("Gagal menghapus dokumen.");
   }
 });
+
+
+
+
+node_modules/
+.env
+data/uploaded_file/
+
+
+
+
+
