@@ -1,0 +1,4 @@
+"indexname","indexdef"
+"institutions_pkey","CREATE UNIQUE INDEX institutions_pkey ON public.upload_document USING btree (id)"
+"institutions_folder_name_key","CREATE UNIQUE INDEX institutions_folder_name_key ON public.upload_document USING btree (folder_name)"
+"idx_upload_document_user_id","CREATE INDEX idx_upload_document_user_id ON public.upload_document USING btree (user_id)"
