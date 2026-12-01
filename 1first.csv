@@ -1,4 +1,0 @@
-"column_name","data_type","numeric_precision","numeric_scale","column_default"
-"max_file_mb","integer",32,0,"3"
-"max_files","integer",32,0,"20"
-"max_total_mb","integer",32,0,"60"
