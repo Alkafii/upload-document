@@ -1,0 +1,15 @@
+"id","upload_document_id","document_name","original_filename","stored_filename","mime_type","file_size","created_at","workflow_document_id"
+559,132,"Radioactive - Positive","25 - API Virtual Account - Payment - Negatif.pdf","e4b083ef-c0e7-4df7-94a0-81b73caa5e27.pdf","application/pdf",997302,"2026-12-02 09:51:46.31931",NULL
+560,132,"Radioactive -  Negative","25 - API Virtual Account - Payment - Positif.pdf","54c1bc3c-429f-4d4a-a22b-544fe7ff70fe.pdf","application/pdf",1427555,"2026-12-02 09:51:46.31931",NULL
+561,132,"Detonator Check Status - Negative","26 - API Virtual Account - Inquiry Status - Negatif.pdf","465b42a0-e070-460e-842d-87164ba73b2b.pdf","application/pdf",653401,"2026-12-02 09:51:46.31931",NULL
+562,132,"Detonator Check Status - Positive","26 - API Virtual Account - Inquiry Status - Positif.pdf","873674a5-5c3e-4855-8052-f302b1248937.pdf","application/pdf",870784,"2026-12-02 09:51:46.31931",NULL
+563,133,"Bomb Explotion - Negative","25 - API Virtual Account - Payment - Negatif.pdf","74cd06b9-ac4f-4d5b-aed5-247e810cd768.pdf","application/pdf",997302,"2026-12-02 09:52:49.45371",NULL
+564,133,"Bomb Explotion - Positive","25 - API Virtual Account - Payment - Positif.pdf","6a1bf687-e677-44ae-98dd-10e634a7500f.pdf","application/pdf",1427555,"2026-12-02 09:52:49.45371",NULL
+565,133,"Detonator Check Status - Negative","26 - API Virtual Account - Inquiry Status - Negatif.pdf","5d8a81c9-e4a2-40a4-aa33-4fa7ea207785.pdf","application/pdf",653401,"2026-12-02 09:52:49.45371",NULL
+566,133,"Detonator Check Status - Positive","26 - API Virtual Account - Inquiry Status - Positif.pdf","557fb36a-d97a-4cec-8019-b36c5851e867.pdf","application/pdf",870784,"2026-12-02 09:52:49.45371",NULL
+567,134,"Rocket Launcer SNAP Explotion - Negatif","26 - API Virtual Account - Inquiry Status - Negatif.pdf","638a040b-cb27-484a-a67b-903742584058.pdf","application/pdf",653401,"2026-12-02 09:54:22.881985",NULL
+568,134,"Rocket Launcer SNAP Explotion - Positif","26 - API Virtual Account - Inquiry Status - Positif.pdf","87a24706-7731-4401-9f3d-bfac005ef8b9.pdf","application/pdf",870784,"2026-12-02 09:54:22.881985",NULL
+569,134,"Rocket Launcer SNAP Sukhoi Nuclear - Negatif","25 - API Virtual Account - Payment - Negatif.pdf","fca73cfa-92cb-4901-87d0-306a82ac7ac8.pdf","application/pdf",997302,"2026-12-02 09:54:22.881985",NULL
+570,134,"Rocket Launcer SNAP Sukhoi Nuclear - Positif","25 - API Virtual Account - Payment - Positif.pdf","9144a236-dd03-46f9-a512-20c480c8b7ea.pdf","application/pdf",1427555,"2026-12-02 09:54:22.881985",NULL
+600,146,"26   API Virtual Account   Inquiry Status   Negatif","26 - API Virtual Account - Inquiry Status - Negatif.pdf","e214795d-7f2e-4806-87f4-575619361a4d.pdf","application/pdf",653401,"2026-12-04 13:27:33.295241",NULL
+601,146,"26   API Virtual Account   Inquiry Status   Positif","26 - API Virtual Account - Inquiry Status - Positif.pdf","24f2082a-497e-4060-8395-73dd1b6cec90.pdf","application/pdf",870784,"2026-12-04 13:27:33.295241",NULL
