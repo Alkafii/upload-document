@@ -1,16 +1,1 @@
-SELECT
-    i.id AS integration_id,
-    i.name AS partner_name,
-    i.api_name,
-    i.created_at,
-    COUNT(ud.id) AS total_uploaded_documents
-FROM upload_document i
-LEFT JOIN uploaded_documents ud
-    ON ud.upload_document_id = i.id
-GROUP BY
-    i.id,
-    i.name,
-    i.api_name,
-    i.created_at
-ORDER BY i.id DESC
-LIMIT 10;
+
