@@ -1,1 +1,44 @@
+<th
+    class="column-number sortable-header"
+    data-sort="number"
+    tabindex="0"
+    role="button"
+    aria-label="Sort by number"
+    aria-sort="none"
+>
+    <div class="table-select-all">
+        <input
+            type="checkbox"
+            id="check"
+            class="check"
+            aria-label="Select all rows"
+        >
 
+        <span class="sort-label">
+            No. <span class="sort-icon">↕</span>
+        </span>
+    </div>
+</th>
+
+
+
+
+/* Number column sorting alignment */
+
+.integration-table .column-number .table-select-all {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.integration-table .column-number .sort-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.integration-table .column-number .sort-icon {
+    margin-left: 0;
+    line-height: 1;
+}
