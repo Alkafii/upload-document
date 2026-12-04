@@ -1,1 +1,59 @@
+WITH stage_progress AS (
+    SELECT
+        iws.id AS stage_id,
+        iws.stage_name_snapshot,
+        iws.stage_order_snapshot,
 
+        COUNT(iwd.id) FILTER (
+            WHERE iwd.is_required_snapshot = TRUE
+        ) AS total_required,
+
+        COUNT(DISTINCT iwd.id) FILTER (
+            WHERE
+                iwd.is_required_snapshot = TRUE
+                AND ud.id IS NOT NULL
+        ) AS completed_required
+
+    FROM integration_workflow_stages iws
+
+    LEFT JOIN integration_workflow_documents iwd
+        ON iwd.integration_workflow_stage_id = iws.id
+
+    LEFT JOIN uploaded_documents ud
+        ON ud.workflow_document_id = iwd.id
+
+    WHERE iws.upload_document_id = 147
+
+    GROUP BY
+        iws.id,
+        iws.stage_name_snapshot,
+        iws.stage_order_snapshot
+),
+
+first_incomplete AS (
+    SELECT MIN(stage_order_snapshot) AS stage_order
+    FROM stage_progress
+    WHERE total_required > completed_required
+)
+
+SELECT
+    sp.stage_id,
+    sp.stage_name_snapshot,
+    sp.stage_order_snapshot,
+    sp.total_required,
+    sp.completed_required,
+
+    CASE
+        WHEN sp.total_required = sp.completed_required
+            THEN 'COMPLETED'
+
+        WHEN sp.stage_order_snapshot = fi.stage_order
+            THEN 'IN PROGRESS'
+
+        ELSE 'PENDING'
+    END AS stage_status
+
+FROM stage_progress sp
+CROSS JOIN first_incomplete fi
+
+ORDER BY sp.stage_order_snapshot;
