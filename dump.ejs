@@ -1,17 +1,19 @@
-cd "D:/17. Belajar Programming/Latihan Programming/Project Bulk Upload FIle"
+PS D:\17. Belajar Programming\Latihan Programming\Project Bulk Upload FIle> npm run db:clone:sqlite
 
-git fetch origin
+> redesign_upload_bulk@1.0.0 db:clone:sqlite
+> node database/migrate-postgres-to-sqlite.js
 
-git checkout pagination-unification-20261211
+==========================================
+POSTGRESQL -> SQLITE DATA CLONE
+==========================================
+SQLite tujuan: D:\17. Belajar Programming\Latihan Programming\Project Bulk Upload FIle\data\bulk_upload_dev.db
 
-git checkout -b pagination-unification-20261211 origin/pagination-unification-20261211
+1. Menguji koneksi PostgreSQL...
+Koneksi PostgreSQL berhasil. Snapshot sumber dikunci konsisten.
 
+2. Membuat/memeriksa struktur SQLite...
 
-git branch
-
-npm install
-npm start
-
-
-
-git pull origin pagination-unification-20261211
+==========================================
+CLONE GAGAL
+==========================================
+no such column: workflow_document_id
