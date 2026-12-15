@@ -1,1 +1,1 @@
-
+pada halaman /read_data, kan ada section card Document Board, pada setiap stages kanban terdapat button add document, saat diklik akan menampilkan modal, pada modal tersebut ada input dokumen, menurutmu bagus gak jika input tersebut diberikan css agar menjadi dropzone guna drag and drop oleh user? kalau bagus, tolong buatkan
